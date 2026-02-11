@@ -1,6 +1,6 @@
 "use client"
 
-import React, { useState, useEffect } from "react"
+import { useState, useEffect } from "react"
 import Link from "next/link"
 import { ThemeToggle } from "./theme-toggle"
 
@@ -38,7 +38,7 @@ export default function Header() {
                 ${showHeader ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-10"}
               `}
             >
-              Portfolio.
+              Portfolio
             </Link>
           </div>
 

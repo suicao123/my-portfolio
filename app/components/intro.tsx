@@ -47,7 +47,7 @@ export default function Intro() {
             ${showText ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}
           `}
         >
-          Nguyễn Văn A
+          Chong tuấn Phát
         </h1>
         
         <p

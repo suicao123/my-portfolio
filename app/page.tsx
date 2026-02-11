@@ -1,4 +1,9 @@
+import About from "./components/about";
+import Footer from "./components/footer";
+import Hero from "./components/hero";
 import Intro from "./components/intro";
+import Projects from "./components/projects";
+import Skills from "./components/skills";
 
 export default function Home() {
   return (
@@ -6,24 +11,18 @@ export default function Home() {
 
       <Intro />
 
-      <section id="hero" className="h-screen flex items-center justify-center pt-16">
-        <h1 className="text-5xl font-bold">Hello, I'm A Developer</h1>
-      </section>
+      <Hero />
 
       {/* Phần About */}
-      <section id="about" className="h-screen bg-gray-100 dark:bg-zinc-900 flex items-center justify-center">
-        <h2 className="text-3xl font-bold">About Section</h2>
-      </section>
+      <About />
 
       {/* Phần Skills */}
-      <section id="skills" className="h-screen flex items-center justify-center">
-        <h2 className="text-3xl font-bold">Skills Section</h2>
-      </section>
+      <Skills />
 
       {/* Phần Projects */}
-      <section id="projects" className="h-screen bg-gray-100 dark:bg-zinc-900 flex items-center justify-center">
-        <h2 className="text-3xl font-bold">Projects Section</h2>
-      </section>
+      <Projects />
+
+      <Footer />
     </main>
   );
 }
